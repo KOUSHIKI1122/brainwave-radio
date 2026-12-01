@@ -6,8 +6,7 @@ Synthetic EEG that drifts through three mental states over 60 seconds: relaxed, 
 
 ## Run it
 
-    pip install numpy scipy matplotlib
-    python radio.py
+try it https://koushiki1122.github.io/brainwave-radio/
 
 ## Play with it
 
