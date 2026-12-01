@@ -6,7 +6,7 @@ Synthetic EEG that drifts through three mental states over 60 seconds: relaxed, 
 
 ## Run it
 
-try it https://koushiki1122.github.io/brainwave-radio/
+[**Try it live →**](https://koushiki1122.github.io/brainwave-radio/)
 
 ## Play with it
 
